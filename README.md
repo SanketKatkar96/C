@@ -60,4 +60,3 @@ int main()
 10 File Handling	:-Read and write files.
 ~~~
 
- sanket kisan katkar isa happy  
